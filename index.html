@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Together From Afar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Together From Afar</h1>
+      <p>Build closeness, share memories, and keep your long-distance love strong.</p>
+      <a href="#features" class="button">Explore ideas</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" id="features">
+      <div class="card">
+        <h2>Countdown to your next visit</h2>
+        <p>Set the date and watch the days until you are together again.</p>
+        <div class="countdown-card">
+          <div class="countdown-item">
+            <span id="days">00</span>
+            <small>days</small>
+          </div>
+          <div class="countdown-item">
+            <span id="hours">00</span>
+            <small>hours</small>
+          </div>
+          <div class="countdown-item">
+            <span id="minutes">00</span>
+            <small>minutes</small>
+          </div>
+          <div class="countdown-item">
+            <span id="seconds">00</span>
+            <small>seconds</small>
+          </div>
+        </div>
+        <form id="visit-form" class="inline-form">
+          <label for="visit-date">Next visit date</label>
+          <input type="date" id="visit-date" />
+          <button type="submit">Save</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Love notes</h2>
+        <p>Write notes for each other and keep them safe on this page.</p>
+        <form id="note-form" class="note-form">
+          <input type="text" id="note-input" placeholder="Add a sweet message" maxlength="120" />
+          <button type="submit">Add note</button>
+        </form>
+        <ul id="notes-list" class="notes-list"></ul>
+      </div>
+    </section>
+
+    <section class="extra">
+      <div class="card">
+        <h2>Memory lane</h2>
+        <p>Save your favorite shared memories and revisit them together.</p>
+        <textarea id="memory-input" rows="4" placeholder="Write about a favorite moment..." maxlength="240"></textarea>
+        <button id="save-memory">Save memory</button>
+        <ul id="memories-list" class="notes-list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Daily question</h2>
+        <p>Start a conversation with a thoughtful question.</p>
+        <div class="prompt-box">
+          <p id="prompt-text">Press the button to get a new question.</p>
+          <button id="new-prompt">New question</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed for long-distance couples who want to keep the spark alive.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

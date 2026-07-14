@@ -1,0 +1,203 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f7f5ff;
+  color: #1b1b2b;
+  --primary: #6e4eff;
+  --surface: #ffffff;
+  --muted: #7b7b95;
+  --border: #e7e4fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(110, 78, 255, 0.18), transparent 28%),
+    linear-gradient(180deg, #f0ecff 0%, #f7f5ff 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hero {
+  display: grid;
+  place-items: center;
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+
+.hero p {
+  max-width: 45rem;
+  margin: 1.5rem auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.8rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 18px 40px rgba(110, 78, 255, 0.18);
+}
+
+main {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto 3rem;
+}
+
+.intro,
+.extra {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 1.75rem;
+  box-shadow: 0 24px 60px rgba(58, 47, 107, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.countdown-card {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(80px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.3rem;
+}
+
+.countdown-item {
+  background: #f5f1ff;
+  border-radius: 20px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.countdown-item span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.countdown-item small {
+  color: var(--muted);
+}
+
+.inline-form,
+.note-form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.inline-form label {
+  font-weight: 600;
+}
+
+.inline-form input,
+.note-form input,
+textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #f8f6ff;
+  font: inherit;
+  color: #1b1b2b;
+}
+
+.inline-form button,
+.note-form button,
+#save-memory,
+#new-prompt {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 0.95rem 1.25rem;
+  border-radius: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.notes-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.notes-list li {
+  padding: 1rem 1rem 0.9rem;
+  border-radius: 20px;
+  background: #f5f1ff;
+  position: relative;
+}
+
+.notes-list li button {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.prompt-box {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.prompt-box p {
+  margin: 0;
+  min-height: 3rem;
+  color: #312f47;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 1.5rem 1rem 3rem;
+}
+
+@media (min-width: 860px) {
+  .intro,
+  .extra {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 3.5rem;
+  }
+}
